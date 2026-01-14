@@ -21,7 +21,7 @@
     "ant-design-vue": "4.x",
     "dayjs": "^1.11.11",
     "heic2any": "^0.0.4",
-    "nuxt": "3.8.2",
+    "nuxt": "3.19.0",
     "pinia": "^2.1.7",
     "sortablejs": "^1.15.2",
     "vue": "^3.4.19",
